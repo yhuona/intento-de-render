@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horarios - Noemi</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='WebStyle.css') }}">
+</head>
+<body>
+    <div class="main-container">
+        <header class="header-banner">
+            <img src="{{ url_for('static', filename='img/kao.jpg') }}" alt="Banner Deportes">
+            <h1>Mi Biblioteca de Deportes</h1>
+        </header>
+
+        <h2>Horarios Deportivos</h2>
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Día</th>
+                        <th>Horario</th>
+                        <th>Deporte</th>
+                        <th>Cancha</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Lunes</td>
+                        <td>10:00 - 13:30</td>
+                        <td>Esgrima</td>
+                        <td>Cancha 4</td>
+                    </tr>
+                    <tr>
+                        <td>Martes</td>
+                        <td>12:30 - 15:00</td>
+                        <td>Patinaje sobre Hielo</td>
+                        <td>Cancha 7</td>
+                    </tr>
+                    <tr>
+                        <td>Miércoles</td>
+                        <td>09:00 - 11:30</td>
+                        <td>Béisbol</td>
+                        <td>Cancha 1</td>
+                    </tr>
+                    <tr>
+                        <td>Jueves</td>
+                        <td>15:00 - 17:00</td>
+                        <td>Equitación</td>
+                        <td>Cancha 4</td>
+                    </tr>
+                    <tr>
+                        <td>Viernes</td>
+                        <td>08:00 - 10:00</td>
+                        <td>Arquería</td>
+                        <td>Cancha 3</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div style="margin-top: 20px;">
+            <a href="{{ url_for('inicio') }}" class="btn-nav">Volver al Registro</a>
+            <a href="{{ url_for('galeria') }}" class="btn-nav">Ver Galería</a>
+        </div>
+    </div>
+</body>
+</html>

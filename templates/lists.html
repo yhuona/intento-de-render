@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Deportes - Noemi</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='WebStyle.css') }}">
+</head>
+<body>
+    <div class="main-container">
+        <header class="header-banner">
+            <img src="{{ url_for('static', filename='img/kao.jpg') }}" alt="Banner Deportes">
+            <h1>Mi Biblioteca de Deportes</h1>
+        </header>
+
+        <h2>Añadir a la Lista</h2>
+        <form action="/agregar" method="POST">
+            <div>
+                <label>Nombre del Deporte:</label>
+                <input type="text" name="nombre" required>
+            </div>
+            <div>
+                <label>Categoría:</label>
+                <select name="categoria" required>
+                    <option value="De precisión">De precisión</option>
+                    <option value="De invierno">De invierno</option>
+                    <option value="Ecuestre">Ecuestre</option>
+                    <option value="De contacto">De contacto</option>
+                </select>
+            </div>
+            <div>
+                <label>Jugadores:</label>
+                <select name="jugadores" required>
+                    <option value="Individual">Individual</option>
+                    <option value="Equipos">Equipos</option>
+                    <option value="Ambos">Ambos</option>
+                </select>
+            </div>
+            <div>
+                <label>Rangos de edad:</label>
+                <input type="text" name="rangos" placeholder="Ej: 9-12 años" required>
+            </div>
+            <div>
+                <label>Entrenamiento:</label>
+                <input type="text" name="entrenamiento" required>
+            </div>
+            <div>
+                <label>Duración:</label>
+                <input type="text" name="duracion" placeholder="Ej: 90 minutos" required>
+            </div>
+            <div>
+                <label>Beneficios:</label>
+                <input type="text" name="beneficios" required>
+            </div>
+            <button type="submit">Guardar Datos</button>
+        </form>
+
+        <hr style="border: 0; height: 1px; background: var(--serenity-blue); margin: 20px 0;">
+
+        <h2>Deportes Registrados</h2>
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Nombre</th>
+                        <th>Categoría</th>
+                        <th>Modalidad</th>
+                        <th>Edad</th>
+                        <th>Entrenamiento</th>
+                        <th>Duración</th>
+                        <th>Beneficios</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for deporte in deportes %}
+                    <tr>
+                        <td>{{ deporte[0] }}</td>
+                        <td>{{ deporte[1] }}</td>
+                        <td>{{ deporte[2] }}</td>
+                        <td>{{ deporte[3] }}</td>
+                        <td>{{ deporte[4] }}</td>
+                        <td>{{ deporte[5] }}</td>
+                        <td>{{ deporte[6] }}</td>
+                        <td>{{ deporte[7] }}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+
+        <div style="margin-top: 20px;">
+            <a href="{{ url_for('galeria') }}" class="btn-nav">Ver Galería</a>
+            <a href="{{ url_for('horarios') }}" class="btn-nav">Horarios</a>
+        </div>
+    </div>
+</body>
+</html>

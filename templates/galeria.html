@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería de Deportes - Noemi</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='WebStyle.css') }}">
+</head>
+<body>
+    <div class="main-container">
+        <header class="header-banner">
+            <img src="{{ url_for('static', filename='img/kao.jpg') }}" alt="Banner Deportes">
+            <h1>Galería Desplazable</h1>
+        </header>
+
+        <h2>Más sobre la Lista</h2>
+        <p>Explora las tarjetas de deportes:</p>
+
+        <div class="gallery-container">
+            <div class="gallery-card">
+                <img src="{{ url_for('static', filename='img/fencing.jpg') }}" alt="Esgrima" class="gallery-banner-img">
+                <div class="gallery-info">
+                    <h3>Esgrima</h3>
+                    <p><strong>Modalidad:</strong> Individual y Equipos</p>
+                    <p><strong>Popularidad:</strong> Gran relevancia institucional a nivel mundial.</p>
+                </div>
+            </div>
+
+            <div class="gallery-card">
+                <img src="{{ url_for('static', filename='img/icesky.jpg') }}" alt="Patinaje" class="gallery-banner-img">
+                <div class="gallery-info">
+                    <h3>Patinaje sobre hielo</h3>
+                    <p><strong>Modalidad:</strong> Individual y Parejas</p>
+                    <p><strong>Popularidad:</strong> Cuenta con una base masiva de practicantes.</p>
+                </div>
+            </div>
+
+            <div class="gallery-card">
+                <img src="{{ url_for('static', filename='img/beisball.jpg') }}" alt="Béisbol" class="gallery-banner-img">
+                <div class="gallery-info">
+                    <h3>Béisbol</h3>
+                    <p><strong>Modalidad:</strong> Equipos</p>
+                    <p><strong>Popularidad:</strong> Popularidad masiva en América y Asia.</p>
+                </div>
+            </div>
+
+            <div class="gallery-card">
+                <img src="{{ url_for('static', filename='img/riding.jpg') }}" alt="Equitación" class="gallery-banner-img">
+                <div class="gallery-info">
+                    <h3>Equitación</h3>
+                    <p><strong>Modalidad:</strong> Individual y Equipos</p>
+                    <p><strong>Popularidad:</strong> Tradición sólida a nivel mundial.</p>
+                </div>
+            </div>
+
+            <div class="gallery-card">
+                <img src="{{ url_for('static', filename='img/archery.jpg') }}" alt="Arquería" class="gallery-banner-img">
+                <div class="gallery-info">
+                    <h3>Arquería</h3>
+                    <p><strong>Modalidad:</strong> Individual y Equipos</p>
+                    <p><strong>Popularidad:</strong> Relevancia olímpica en constante crecimiento.</p>
+                </div>
+            </div>
+        </div>
+
+        <div style="margin-top: 20px;">
+            <a href="{{ url_for('inicio') }}" class="btn-nav">Volver al Registro</a>
+            <a href="{{ url_for('horarios') }}" class="btn-nav">Horarios</a>
+        </div>
+    </div>
+</body>
+</html>
