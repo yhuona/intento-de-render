@@ -62,6 +62,7 @@ def horarios():
 def galeria():
     return render_template('galeria.html')
 
-if __name__ == "__main__":
     crear_base_datos()
+
+if __name__ == "__main__":
     app.run(debug=True)
